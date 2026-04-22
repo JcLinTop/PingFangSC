@@ -2,29 +2,41 @@
 @font-face {
     font-family: 'PingFangSC-Ultralight-woff2';
     src: url('https://cdn.jsdelivr.net/gh/JcLinTop/PingFangSC@main/PingFangSC-Ultralight.woff2') format('woff2');
+	font-weight: 100;
+	font-style: normal;
 }
 /* 苹方-简 纤细体 */
 @font-face {
     font-family: 'PingFangSC-Thin-woff2';
     src: url('https://cdn.jsdelivr.net/gh/JcLinTop/PingFangSC@main/PingFangSC-Thin.woff2') format('woff2');
+	font-weight: 200;
+	font-style: normal;
 }
 /* 苹方-简 细体 */
 @font-face {
     font-family: 'PingFangSC-Light-woff2';
     src: url('https://cdn.jsdelivr.net/gh/JcLinTop/PingFangSC@main/PingFangSC-Light.woff2') format('woff2');
+	font-weight: 300;
+	font-style: normal;
 }
 /* 苹方-简 常规体 */
 @font-face {
     font-family: 'PingFangSC-Regular-woff2';
     src: url('https://cdn.jsdelivr.net/gh/JcLinTop/PingFangSC@main/PingFangSC-Regular.woff2') format('woff2');
+	font-weight: 400;
+	font-style: normal;
 }
 /* 苹方-简 中黑体 */
 @font-face {
     font-family: 'PingFangSC-Medium-woff2';
     src: url('https://cdn.jsdelivr.net/gh/JcLinTop/PingFangSC@main/PingFangSC-Medium.woff2') format('woff2');
+	font-weight: 500;
+	font-style: normal;
 }
 /* 苹方-简 中粗体 */
 @font-face {
     font-family: 'PingFangSC-Semibold-woff2';
     src: url('https://cdn.jsdelivr.net/gh/JcLinTop/PingFangSC@main/PingFangSC-Semibold.woff2') format('woff2');
+	font-weight: 600;
+	font-style: normal;
 }
